@@ -8,4 +8,8 @@
 
 ### 22/11/2016
 
+- Primeiros testes utilizando os sensores de presença e de umidade e temperatura.
+
 -
+
+### 23/11/2016
