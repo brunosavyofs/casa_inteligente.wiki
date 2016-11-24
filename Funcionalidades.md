@@ -6,7 +6,7 @@
 
  - Acionamento automático das luzes da garagem
 
-     Assim que o carro for estacionado na garagem, as luzes do ambiente se acenderão. Elas poderão ser apagadas ou ligadas manualmente via interruptor ou App.
+     Assim que o carro for estacionado na garagem, as luzes do ambiente se acenderão. O acionamento automático poderá ser desabilitado via botão ou App.
 
  - Dispositivo de alarme com utilização de sensor de movimento
 
